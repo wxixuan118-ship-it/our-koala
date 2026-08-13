@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Our Koala builds focused, useful web products across AI, calculators, education, lifestyle and Web3.">
+  <title>Our Koala — Useful products for everyday problems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="recommendations.css">
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="brand" href="#top" aria-label="Our Koala home"><span class="mark">OK</span><span>Our Koala</span></a>
+    <nav aria-label="Primary navigation"><a href="#products">Products</a><a href="recommendations.html">Recommendations</a><a href="#principles">Principles</a><a class="nav-cta" href="mailto:hello@ourkoala.com">Let’s talk</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="eyebrow"><span></span> Independent product studio</div>
+      <h1>Small tools.<br><em>Genuinely useful.</em></h1>
+      <p>We build focused web products that turn everyday questions into clear, practical answers — without the clutter.</p>
+      <div class="hero-actions"><a class="button" href="#products">Explore our products <span>↘</span></a><span class="availability"><i></i> Building since 2026</span></div>
+      <div class="orb orb-a"></div><div class="orb orb-b"></div>
+    </section>
+
+    <section class="strip" aria-label="Product categories"><div>AI & CARE <b>•</b> CALCULATORS <b>•</b> WRITING TOOLS <b>•</b> GAMES <b>•</b> WEB3 <b>•</b> GUIDES <b>•</b> AI & CARE <b>•</b> CALCULATORS</div></section>
+
+    <section class="products wrap" id="products">
+      <div class="section-head"><div><span class="kicker">Our work</span><h2>Products with a point of view.</h2></div><p>One clear job, carefully done. Explore our growing family of practical tools and specialist guides.</p></div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="active" data-filter="all">All <sup>13</sup></button><button data-filter="tools">Tools</button><button data-filter="guides">Guides</button><button data-filter="play">Play</button><button data-filter="web3">Web3</button>
+      </div>
+      <div class="grid" id="product-grid"></div>
+      <div class="directory-cta"><div><span class="kicker">Recommendation directory</span><h3>1,950 ways to discover our products.</h3><p>Browse 150 recommendation links for every product in the Our Koala family.</p></div><a class="button dark" href="recommendations.html">Open directory <span>↗</span></a></div>
+    </section>
+
+    <section class="principles" id="principles"><div class="wrap principles-inner">
+      <div><span class="kicker light">How we build</span><h2>Useful by design.</h2></div>
+      <div class="principle-list">
+        <article><b>01</b><div><h3>Start with the question</h3><p>Every product begins with a real task, not a feature list.</p></div></article>
+        <article><b>02</b><div><h3>Make the answer clear</h3><p>Fast, focused experiences with no unnecessary friction.</p></div></article>
+        <article><b>03</b><div><h3>Earn lasting trust</h3><p>Transparent methods, useful content and products people return to.</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="contact wrap"><span class="kicker">Work with us</span><h2>Have an idea worth<br><em>making useful?</em></h2><a class="button dark" href="mailto:hello@ourkoala.com">hello@ourkoala.com <span>↗</span></a></section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><span class="mark">OK</span><span>Our Koala</span></a><p>Independent products for a clearer web.</p><small>© <span id="year"></span> Our Koala</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
