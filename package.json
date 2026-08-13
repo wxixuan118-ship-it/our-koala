@@ -1,0 +1,13 @@
+{
+  "name": "our-koala",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Our Koala static product directory",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
